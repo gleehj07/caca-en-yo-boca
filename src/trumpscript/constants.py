@@ -1,6 +1,8 @@
 __author__ = 'github.com/samshadwell'
 
 # Token constants
+T_End = -1
+
 T_Plus = 0
 T_Minus = 1
 T_Times = 2
@@ -31,6 +33,9 @@ T_Make = 50
 T_Question = 51
 T_Print = 52
 T_While = 53
+T_Input = 54
+
+T_Mod = 55
 
 # Error messages
 ERROR_CODES = {
@@ -53,5 +58,7 @@ ERROR_CODES = {
     # Don't even try to make numbers smaller than 1,000,000
     'too_small': ["I'm really rich.", "Part of the beauty of me is I'm very rich."],
     # Let them know we don't need to run as root
-    'root': ['America doesn\'t need root to be great.']
+    'root': ['America doesn\'t need root to be great.'],
+    # If we're not happy with one of this process's SSL certificates
+    'ssl': ["An 'extremely credible source' has called my office and told me that one of this process's SSL certificates is a fraud."]
 }

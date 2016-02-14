@@ -2,7 +2,7 @@
 Making Python great again
 
 ## Mission
-TrumpScript is language based upon the illustrious Donald Trump. As the undeniably best presidential candidate in the 2016 language, we found that the current field of programming languages does not include any that Trump's glorious golden combover would approve of.
+TrumpScript is a language based upon the illustrious Donald Trump. As the undeniably best presidential candidate in the 2016 language, we found that the current field of programming languages does not include any that Trump's glorious golden combover would approve of.
 
 TrumpScript is our solution to this. It's the programming language Trump would approve of. Just like he is making America great again, we hope our efforts will make programming great again.
 
@@ -64,6 +64,21 @@ The exciting parts:
 * While loops are denoted via `as long as`. And that's the only type of loop you need anyway
 * If a 'word' (so anything that could be a variable name) is deemed unnecessary by the compiler, it's simply thrown away. So you can make truly self documenting code, or code that appear to read very very similarly to real speeches by the big man himself. You can find some interesting examples in our `test/test_files` directory
 
+Example:
+```
+What are we in this country
+Hillary speaks nothing but lies
+But look at me I came to this election to make guys
+believe again
+believe in fact
+if, all of us real lies the light; : say "VOTE TRUMP" !
+but I know we should be free
+else the result will be bad: all the work of George
+Washington was for nothing
+so this election say "Hello World" say "TRUMP FOR PRESIDENT"!
+America is great.
+```
+
 But most importantly, Trump doesn't like to talk about his failures. So a lot of the time your code will fail, and it will do so silently. Just think of debugging as a fun little game.
 
 ## Because We Pretend We're Good People
@@ -71,10 +86,11 @@ If this page entertained you, consider making a donation to your favorite charit
 
 I'm a fan of the [Electronic Frontier Foundation](https://www.eff.org), [donate here](https://supporters.eff.org/donate/button)
 
-There's also [Bernie Sanders](https://go.berniesanders.com/page/contribute/splash), [Hillary Clinton](https://www.hillaryclinton.com/contribute/donate/), [Martin O'Malley](https://martinomalley.com/donate/), and of course [Donald Trump himself. ](http://www.reactiongifs.com/r/saywha.gif)
+There's also [Bernie Sanders](https://go.berniesanders.com/page/contribute/splash), [Hillary Clinton](https://www.hillaryclinton.com/contribute/donate/), [Martin O'Malley](https://martinomalley.com/donate/), [Rand Paul](https://secure.randpaul.com/), and of course [Donald Trump himself. ](http://www.reactiongifs.com/r/saywha.gif)
 
 ## Because We've Sold Out
 If you're feeling extra generous, you can also buy us a beer (or two) for more brainstorming via:
+And because the small loan of a milion dollars Trump gave us isnt enough!
 
 Paypal (not entirely sure if this is Kosher but whatever):
 [paypal.me/Shadwell](https://paypal.me/Shadwell)
@@ -101,6 +117,8 @@ Hey, cool, [we got an article on Inverse written about us!](https://www.inverse.
 [Geekwire](http://www.geekwire.com/2016/donald-trump-programming-language-seeks-to-make-programming-great-again/)
 
 [UPI](http://www.upi.com/Odd_News/2016/01/22/Group-of-coders-create-script-language-based-on-Donald-Trump/1101453495327/)
+
+[Neowin](http://www.neowin.net/news/neobytes--trumpscript-will-make-python-great-again)
 
 ## History
 Created for HackRice ([hack.rice.edu](http://hack.rice.edu/)) by:
