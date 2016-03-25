@@ -30,7 +30,6 @@ class Utils:
         :return:
         """
         Utils.no_wimps()
-        Utils.no_commies_mexicans_or_kenyans(warn)
 
     @staticmethod
     def warn(str, *args) -> None:
@@ -39,51 +38,3 @@ class Utils:
         :return:
         """
         print('WARNING: ' + (str % args), file=sys.stderr)
-
-    @staticmethod
-    def no_wimps() -> None:
-        """
-        Make sure we're not executing as root, because America is strong
-        :return:
-        """
-        if os.name != 'nt' and os.geteuid() == 0:
-            raise Utils.SystemException('root')
-
-    @staticmethod
-    def no_commies_mexicans_or_kenyans(warn=True) -> None:
-        """
-        Make sure we aren't executing on a Chinese or Mexican system, because
-        America has traditional values.
-        If we have a Kenyan SSL root on our system, refuse to run entirely,
-        because we can't have that, can we?
-        :return:
-        """
-        loc = locale.getdefaultlocale()
-        loc = loc[0].upper() if len(loc) > 0 else ''
-        if 'CN' in loc:
-            raise Utils.SystemException("We can't let China beat us!")
-        elif 'MX' in loc:
-            raise Utils.SystemException("I will build a great [fire]wall on our southern border.")
-
-        # Warn if the system has any certificates from Chinese authorities.
-        # If the system has any certificates from Kenyan authorities,
-        # refuse to run entirely.
-        ctx = ssl.SSLContext(ssl.PROTOCOL_SSLv23)
-        ctx.load_default_certs()
-        for cert in ctx.get_ca_certs():
-            cn, commie = None, False
-            issuer, serial = cert['issuer'], cert['serialNumber']
-            for kv in issuer:
-                # List of tuples containing PKCS#12 key/value tuples
-                kv = kv[0]
-                key, value = kv[0], kv[1]
-                if key == 'countryName':
-                    if value == 'CN':
-                        commie = True
-                    elif value == 'KE':
-                        raise Utils.SystemException('ssl')
-                elif key == 'commonName':
-                    cn = value
-
-            if commie and warn:
-                Utils.warn("SSL certificate `%s` (serial: %s) was made by commies!", cn, serial)
