@@ -34,11 +34,17 @@ def main():
         shut_up = int(shut_up) != 0 if shut_up else False
     except ValueError:
         shut_up = False
-
+        
+    trump_be_simple = os.getenv('TRUMP_BE_SIMPLE')
+    try:
+        trump_be_simple = int(shut_up) != 0 if shut_up else Fals
+    except ValueError:
+        trump_be_simple = False
+    
     Utils.verify_system(not shut_up, wall)
 
     # Compile and go
-    Compiler().compile(sys.argv[-1])
+    Compiler().compile(sys.argv[-1], trump_be_simple)
 
 if __name__ == "__main__":
     main()
