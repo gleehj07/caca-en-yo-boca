@@ -12,11 +12,12 @@ class Compiler:
         self.tk = Tokenizer()
         self.prs = Parser()
 
-    def compile(self, source):
+    def compile(self, source, beQuiet):
         modu = self.parse(self.tokenize(source))
 
         fix_missing_locations(modu)
-        print("Compiled, starting execution\n-------------------\n")
+        if not beQuiet:
+            print("Compiled, starting execution\n-------------------\n")
         exec(compile(modu, filename="<ast>", mode="exec"))
 
     def parse(self, tokens):
