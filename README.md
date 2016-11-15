@@ -2,7 +2,7 @@
 Make Python great again
 
 ## Mission
-TrumpScript is a language based upon the illustrious Donald Trump. As the undeniably best presidential candidate in the 2016 language, we found that the current field of programming languages does not include any that Trump's glorious golden combover would approve of.
+TrumpScript is a language based upon the illustrious Donald Trump. As the undeniably best president-elect in the 2016 language, we found that the current field of programming languages does not include any that Trump's glorious golden combover would approve of.
 
 TrumpScript is our solution to this. It's the programming language Trump would approve of. Just like he is going to make America great again, we hope our efforts will make programming great again.
 
@@ -24,7 +24,7 @@ Add the TrumpScript root directory to your system `PATH` using one of the two fo
 * Enjoy the wonderful world of TrumpScript!
 
 ## Features
-Our language includes several convenient features, perfect for any aspiring Presidential candidate including:
+Our language includes several convenient features, perfect for any aspiring President-elect including:
 * No floating point numbers, only integers. America never does anything halfway.
 * All numbers must be strictly greater than 1 million. The small stuff is inconsequential to us.
 * There are no import statements allowed. All code has to be home-grown and American made.
